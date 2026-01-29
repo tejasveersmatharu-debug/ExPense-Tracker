@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body {
+    background-color: #230007;
+    text-align: center;
+}
+h1 {
+    color:#FDB8B4
+}
+.container {
+    height: 70vh;
+    display:flex;
+    float: auto;
+    flex-wrap:wrap;
+    justify-content:center ;
+    text-align: center;
+}
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);  
+    grid-template-rows: repeat(3, 1fr);  
+    justify-content: center;
+    gap: 1.5vmin;
+
+}
+
+.box {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    height: 18vmin;
+    width: 18vmin;
+    text-align: center ;
+    background-color: #FEDCDA;
+    align-items: center;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.1);
+    font-size: 8vmin;
+    color: #83001B;
+}
+
+.box:hover {
+    background-color: #F96C71;
+}
+.box:active {
+    background-color: #83001B;
+    color: #FEDCDA;
+}
+
+#reset_button {
+    background-color: #83001B;
+    color: #fff;
+    padding: 0; 
+    padding: 1rem;
+    border: none;
+    font-size: 1rem;
+    border-radius: 1.25rem;
+    margin-bottom: 3rem;
+}
+
+#newbtn {
+    background-color: #83001B;
+    color: #fff;
+    padding: 0; 
+    padding: 1rem;
+    border: none;
+    font-size: 1rem;
+    border-radius: 1.25rem;
+    margin: 1rem 0rem 0.7rem 0rem;    
+}
+    
+#msg {
+    color: #FEDCDA;
+    font-size: 4vmin;
+}
+
+.msg-container {
+    margin-top: 40vmin;
+    margin-bottom: 40vmin;
+    height : 20vmin;
+}
+.hide {
+    display: none;
+}
+
+h1 {
+    margin: 2rem;
+}
